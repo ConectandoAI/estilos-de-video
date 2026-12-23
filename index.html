@@ -107,6 +107,13 @@ dialog::backdrop{background:rgba(7,8,12,.84)}
 .passa{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;width:100%}
 .passa .botao{min-height:48px;padding:8px 18px}
 .passa a{margin-left:auto}
+.alem{background:var(--preto);color:var(--branco)}
+.alem .cabeca p,.franco{color:#C6CBD8}
+.cenas{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:36px 24px}
+.cenas video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:20px;background:#000;object-fit:cover}
+.cenas h3{margin:16px 0 4px}
+.cenas p{margin:0;color:#C6CBD8}
+.franco{max-width:44em;margin-top:44px}
 @media(max-width:860px){
  .barra nav a:not(.fica){display:none}
  .abre{display:flex;flex-direction:column;align-items:stretch;gap:0}
@@ -176,6 +183,16 @@ dialog::backdrop{background:rgba(7,8,12,.84)}
 <li data-metas="vender"><a class="cartao" href="#painel" data-id="painel"><span class="tela"><img src="v/painel.jpg" alt="Quadro do estilo Painel de viagem, exemplo de agência de viagens" width="480" height="853" loading="lazy"><video muted loop playsinline preload="none" data-src="v/painel-mini.mp4" aria-hidden="true" tabindex="-1"></video></span><b>Painel de viagem</b><span>Agência de viagens</span></a></li>
 <li data-metas="opiniao"><a class="cartao" href="#viva" data-id="viva"><span class="tela"><img src="v/viva.jpg" alt="Quadro do estilo Palavra viva, exemplo de personal trainer" width="480" height="853" loading="lazy"><video muted loop playsinline preload="none" data-src="v/viva-mini.mp4" aria-hidden="true" tabindex="-1"></video></span><b>Palavra viva</b><span>Personal trainer</span></a></li>
  </ul>
+</div></section>
+<section class="faixa alem" id="alem"><div class="miolo">
+ <div class="cabeca"><h2>Quando letra na tela não basta</h2><p>Aqui acontece uma coisa impossível no meio de um dia comum de trabalho. Aperte para assistir com som.</p></div>
+ <ul class="cenas">
+<li><video controls playsinline preload="none" poster="v/ia-oficina.jpg" src="v/ia-oficina.mp4" width="720" height="1280" aria-label="O carro se abre no ar"></video><h3>O carro se abre no ar</h3><p>Oficina mecânica</p></li>
+<li><video controls playsinline preload="none" poster="v/ia-confeitaria.jpg" src="v/ia-confeitaria.mp4" width="720" height="1280" aria-label="A fábrica dentro do bolo"></video><h3>A fábrica dentro do bolo</h3><p>Confeitaria</p></li>
+<li><video controls playsinline preload="none" poster="v/ia-terreno.jpg" src="v/ia-terreno.mp4" width="720" height="1280" aria-label="A casa nasce da planta"></video><h3>A casa nasce da planta</h3><p>Arquitetura e construção</p></li>
+<li><video controls playsinline preload="none" poster="v/ia-petshop.jpg" src="v/ia-petshop.mp4" width="720" height="1280" aria-label="O cachorro que responde"></video><h3>O cachorro que responde</h3><p>Pet shop</p></li>
+ </ul>
+ <p class="franco">As cenas de 15 segundos foram geradas com inteligência artificial, e as pessoas não existem. O SÓC.IO escreve a cena para o seu negócio, com falas e tempos. Você gera na ferramenta de IA que preferir, paga à parte, e ele põe a legenda.</p>
 </div></section>
 <section class="faixa como" id="como"><div class="miolo">
  <h2>Você escreve. O SÓC.IO monta.</h2>
